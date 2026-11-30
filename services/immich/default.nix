@@ -86,7 +86,7 @@ in
   };
 
   myVirtualization.containers.immich.kiosk = {
-    rawImageReference = "ghcr.io/damongolding/immich-kiosk:0.48.0@sha256:3219010e3ac9a9d7ac9b0e5358a3e631e0ce2b1200f746ee3b053eead4e92cd8";
+    rawImageReference = "ghcr.io/damongolding/immich-kiosk:0.48.1@sha256:1ab6dde5900d73a71e5385f1d9b970d77dd3e96015d0a22ddd078b4b292122a1";
     nixSha256 = "sha256-wghUYI4x5MZ/1CazDvhcP5XVTfCcYRzJ+3DdcG0HBz4=";
     environment = {
       LANG = "de_DE";
