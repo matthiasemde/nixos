@@ -87,7 +87,7 @@ in
 
   myVirtualization.containers.immich.kiosk = {
     rawImageReference = "ghcr.io/damongolding/immich-kiosk:0.48.1@sha256:1ab6dde5900d73a71e5385f1d9b970d77dd3e96015d0a22ddd078b4b292122a1";
-    nixSha256 = "sha256-wghUYI4x5MZ/1CazDvhcP5XVTfCcYRzJ+3DdcG0HBz4=";
+    nixSha256 = "sha256-s78GPH1az5yzCCExxp/4qQ5Uop6sRHAJ44+QMnlf4aU=";
     environment = {
       LANG = "de_DE";
       TZ = "Europe/Berlin";
