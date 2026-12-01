@@ -13,8 +13,8 @@ in
   myVirtualization.networks.${backendNetwork} = "";
 
   # myVirtualization.containers.ollama.server = {
-  #   rawImageReference = "ollama/ollama:0.40.17@sha256:ccc42bcd3d5fcf7ab0d532b300382154e1a4da56fc666bdb313b78ebdd912754";
-  #   nixSha256 = "sha256-2biEcz9imFIqueD3FaLtDtpgrMM1Hybx3Uim4+5QkOE=";
+  #   rawImageReference = "ollama/ollama:0.40.18@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec";
+  #   nixSha256 = "sha256-tR4TMDDPW3AOwVKPdS+Jb2g9p3d8JxOSFUkcvxBpuKg=";
   #   networks = [
   #     "traefik"
   #     backendNetwork
