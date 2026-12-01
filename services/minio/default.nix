@@ -36,4 +36,20 @@
         port = "9001";
       });
   };
+  myVirtualization.containers.minio.migration = {
+    rawImageReference = "rclone/rclone:latest@sha256:7cbeec24a44f206067597c0368be4de90ae19a64d5113c7d1938bd737a81e466";
+    nixSha256 = "sha256-yr210X+9A+A2CIwMzmQkZDr+XFm9mp0eB2cf5fYWi38=";
+    environmentFiles = getEnvFiles "minio" "migration";
+    networks = [ "traefik" ];
+    cmd = [
+      "copy"
+      "--transfers"
+      "32"
+      "--checkers"
+      "32"
+      "--checksum"
+      "minio:kopia-remote-backup"
+      "seaweedfs:emdecloud-remote-backup"
+    ];
+  };
 }
