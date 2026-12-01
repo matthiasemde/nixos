@@ -7,8 +7,8 @@
 }:
 {
   myVirtualization.containers.minio.server = {
-    rawImageReference = "quay.io/minio/aistor/minio:RELEASE.2026-05-28T20-50-32Z@sha256:f43826478f78ce99e6def967e67a185b2958c8d5a3ef1b65fe89eed25e602348";
-    nixSha256 = "sha256-ovgwlzTJVv24JSbTLDqjpO96mxD5TszfpmRVdGncNeQ=";
+    rawImageReference = "quay.io/minio/aistor/minio:RELEASE.2026-05-28T20-50-32Z@sha256:107cf2014a9583c74c11e3cdbd6903d89c2244355886b89ce532f4ecae9c23f3";
+    nixSha256 = "sha256-SNU6ZYaPzZg7h4yKD2pWwlJwRQhovHNQ9jHOgyttfls=";
     environmentFiles = getEnvFiles "minio" "server-env";
     environment = {
       # "MINIO_ROOT_USER" =

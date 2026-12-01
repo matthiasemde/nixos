@@ -86,8 +86,27 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    # If you want to use JACK applicatisons, uncomment the following
-    #jack.enable = true;
+
+    extraConfig.pipewire."99-echo-cancel" = {
+      "context.modules" = [
+        {
+          name = "libpipewire-module-echo-cancel";
+          args = {
+            "library.name" = "aec/libspa-aec-webrtc";
+
+            "source.props" = {
+              "node.name" = "echo-cancel-source";
+              "node.description" = "Echo Cancelled Microphone";
+            };
+
+            "sink.props" = {
+              "node.name" = "echo-cancel-sink";
+              "node.description" = "Echo Cancellation Playback";
+            };
+          };
+        }
+      ];
+    };
   };
 
   system.autoUpgrade.persistent = true;
