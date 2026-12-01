@@ -14,7 +14,7 @@ in
 
   # myVirtualization.containers.ollama.server = {
   #   rawImageReference = "ollama/ollama:0.40.18@sha256:1cabd20e1762a7a8444bf4a7110b346d923cd77ab6c97c984434140638c913ec";
-  #   nixSha256 = "sha256-2biEcz9imFIqueD3FaLtDtpgrMM1Hybx3Uim4+5QkOE=";
+  #   nixSha256 = "sha256-tR4TMDDPW3AOwVKPdS+Jb2g9p3d8JxOSFUkcvxBpuKg=";
   #   networks = [
   #     "traefik"
   #     backendNetwork
