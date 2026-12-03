@@ -20,7 +20,7 @@ in
 
     myVirtualization.containers.woodpecker.server = {
       rawImageReference = "woodpeckerci/woodpecker-server:v3.21.0@sha256:54000bd06b022dcac0b8fd987072c43766ed10b7643cf25ad9ff70af51196f08";
-      nixSha256 = "sha256-oZCMX2se+/KKnUM/aPRmWppikS/ijJcqUIf1ta0X+r4=";
+      nixSha256 = "sha256-c30MVVRKoSiHLeaYtBDirneyuMS//sF8gHTcgiS35P0=";
       environment = {
         "WOODPECKER_HOST" = "https://ci.${domain}";
         "WOODPECKER_OPEN" = "false";
