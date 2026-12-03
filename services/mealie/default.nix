@@ -19,8 +19,8 @@ in
     myVirtualization.networks.${backendNetwork} = "";
 
     myVirtualization.containers.mealie.app = {
-      rawImageReference = "ghcr.io/mealie-recipes/mealie:v3.31.0@sha256:e0c056e730122abd92e611af811c29bbad94c6018572180369cd9f3797e49a05";
-      nixSha256 = "sha256-rt7hhkdU4eJ5WGP+j5PY6Ylv/P00n7xaaBDjukCYFto=";
+      rawImageReference = "ghcr.io/mealie-recipes/mealie:v3.32.0@sha256:6f4667d566bc75bc42104789bec345ec6eb0e1998af1685176be33c65b06d009";
+      nixSha256 = "sha256-pv6gmFWI5PqiAX0neJ0R900odlWRhpxFjIeJLUO+U/8=";
       environment = {
         "BASE_URL" = "https://mealie.${domain}";
         "DEFAULT_GROUP" = "Default";
