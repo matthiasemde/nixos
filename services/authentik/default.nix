@@ -132,8 +132,8 @@ in
     };
 
     myVirtualization.containers.authentik.outpost-infra = lib.mkIf cfg.enableOutpost {
-      rawImageReference = "ghcr.io/goauthentik/proxy:2026.8.7@sha256:69efdaaab67dd247ff9d17476cbf0a8b2d1258ced2b65e48ad340ea559625ff2";
-      nixSha256 = "sha256-aY2PoLMpVAR94ekfjMifoqZYp28PWqGpBYJEFCyk6u4=";
+      rawImageReference = "ghcr.io/goauthentik/proxy:2026.11.0@sha256:4d698efc87bc338e5052c5cb194c061d771c7ccab200e9b1d6501c8cdf37f022";
+      nixSha256 = "sha256-utCeNk09pv89jWxNI0fOTYYxcwHTYJ0h7DUkdHTn928=";
       environment = {
         "AUTHENTIK_HOST" = "https://auth.emdecloud.de";
         "AUTHENTIK_INSECURE" = "true";
