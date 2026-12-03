@@ -91,8 +91,8 @@ in
     };
 
     myVirtualization.containers.music-assistant.app = {
-      rawImageReference = "ghcr.io/music-assistant/server:2.10.14@sha256:468995e9eb42e593011fb2153df5b44528a0559cd42803e9d1cb5284c696972a";
-      nixSha256 = "sha256-SckyPYy/K4RcJSNl5qYH1Qso8mbvt+hekzDRlIRVh4k=";
+      rawImageReference = "ghcr.io/music-assistant/server:2.10.15@sha256:e030f29326d04a93b9c4cc470503505be1c8892f6196438e830f1f85f80ea037";
+      nixSha256 = "sha256-xVa+Kus1Um5tcGfbluN3XtjhZmFEDWDULfKKnPrv56w=";
       volumes = [
         "/etc/localtime:/etc/localtime:ro"
         "/data/services/music-assistant/data:/data"
