@@ -55,7 +55,7 @@ in
 
     myVirtualization.containers.woodpecker.agent = {
       rawImageReference = "woodpeckerci/woodpecker-agent:v3.21.0@sha256:9cf65859a977c20b44f27d4a1d69a5d1fcb2dfae21d2f6a08711f2b3cfac4e72";
-      nixSha256 = "sha256-DqS64idr1u+aJb7UYvmBklYQnUKuJjjVIRwVboLv6So=";
+      nixSha256 = "sha256-kwxiJLcJlV1558D6/YX4eKFfOqFhA7MFlYLceEempdY=";
       environment = {
         "WOODPECKER_SERVER" = "woodpecker--server:9000";
         "WOODPECKER_BACKEND" = "docker";
