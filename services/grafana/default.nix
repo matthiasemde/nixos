@@ -202,7 +202,7 @@ in
     };
 
     myVirtualization.containers.grafana.loki = lib.mkIf cfg.enableLoki {
-      rawImageReference = "grafana/loki:3.7.10@sha256:6d789ab9a603ee4429d0fdc4d11512bf2423e8a8c5fc898a9e5aa2d8471ce459";
+      rawImageReference = "grafana/loki:3.7.11@sha256:a553c31d41ebd82bc676c87835bbfd6d7625b5382d1884fe124fc81de01c3461";
       nixSha256 = "sha256-f29HSegktDXteve6D+aENLnpzf9MzDxWIfAZH+yiu10=";
       networks = [ backendNetwork ];
       volumes = [
