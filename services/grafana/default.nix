@@ -203,7 +203,7 @@ in
 
     myVirtualization.containers.grafana.loki = lib.mkIf cfg.enableLoki {
       rawImageReference = "grafana/loki:3.7.11@sha256:a553c31d41ebd82bc676c87835bbfd6d7625b5382d1884fe124fc81de01c3461";
-      nixSha256 = "sha256-f29HSegktDXteve6D+aENLnpzf9MzDxWIfAZH+yiu10=";
+      nixSha256 = "sha256-TIR+i8Wu9lxvy415AvOy1bUFv11PaIZ6BfKcuhUBhAI=";
       networks = [ backendNetwork ];
       volumes = [
         "/data/services/grafana/loki:/loki"
