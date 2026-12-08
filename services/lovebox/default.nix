@@ -7,7 +7,7 @@
 }:
 let
 
-  phpWithImagick = pkgs.php82.buildEnv {
+  phpWithImagick = pkgs.php84.buildEnv {
     extensions = { enabled, all }: enabled ++ [ all.imagick ];
     extraConfig = ''
       memory_limit = 512M
