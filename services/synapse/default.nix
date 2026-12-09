@@ -327,7 +327,7 @@ in
   };
 
   myVirtualization.containers.synapse.element-call-jwt = {
-    rawImageReference = "ghcr.io/element-hq/lk-jwt-service:0.10.0@sha256:caea79d24fa442e74527cab3bc6fa82979d2aea56b9a79c0b18c57d66a182996";
+    rawImageReference = "ghcr.io/element-hq/lk-jwt-service:0.11.0@sha256:72fe4465669c0cd5ebd2ade5466f6d03737543b370fc9978c80088009765f037";
     nixSha256 = "sha256-Qq8K7Yqu+ptZzBD4W69izPHs89cG5YFhT94HPD152Is=";
     environment = {
       "LIVEKIT_JWT_PORT" = "8080";
