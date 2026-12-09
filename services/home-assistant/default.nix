@@ -73,7 +73,7 @@ in
 
     myVirtualization.containers.home-assistant.database = {
       rawImageReference = "mariadb:12.3.4@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba";
-      nixSha256 = "sha256-cDkRVOATNV+aCGHukGmGo2LkvcDvYOObrtYVdhkvhJc=";
+      nixSha256 = "sha256-mOoYaqI7ku5YVaPClIRrEgdBxYnrjNEH5bXwtt2Q1Gk=";
       volumes = [
         "/data/services/home-assistant/database:/var/lib/mysql:z"
       ];
