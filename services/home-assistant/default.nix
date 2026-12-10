@@ -92,7 +92,7 @@ in
 
     myVirtualization.containers.music-assistant.app = {
       rawImageReference = "ghcr.io/music-assistant/server:2.10.16@sha256:0c763adc96e14162b40a5ce3c29c4b21387703906c35bbd558de932d57ff0e84";
-      nixSha256 = "sha256-xVa+Kus1Um5tcGfbluN3XtjhZmFEDWDULfKKnPrv56w=";
+      nixSha256 = "sha256-50L3TN0o77+e/MwpB3qKtKr4cV5Mr3jEgzSmdLjzTFk=";
       volumes = [
         "/etc/localtime:/etc/localtime:ro"
         "/data/services/music-assistant/data:/data"
