@@ -142,7 +142,7 @@ in
     };
 
     myVirtualization.containers.piper.server = {
-      rawImageReference = "rhasspy/wyoming-piper:2.5.4@sha256:333622ab9e4bcd00c80a37219b90a1a9d6aa3fd1ad34e0a6e3bddd36ee999efd";
+      rawImageReference = "rhasspy/wyoming-piper:2.5.6@sha256:a86442a16da39a9d791953905ca15957a577fcb5fb3b3fcf61bdb2a3ef8e790f";
       nixSha256 = "sha256-16eUXIpyQ/AIQxJBLu/Hiv+zcA7joISn3pUcDzPrbIw=";
       volumes = [
         "/data/services/piper/data:/data"
