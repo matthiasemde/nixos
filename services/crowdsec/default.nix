@@ -8,8 +8,8 @@
 }:
 {
   myVirtualization.containers.crowdsec.server = {
-    rawImageReference = "crowdsecurity/crowdsec:v1.8.2-debian@sha256:828cece4ae73204d5c266bc3937543b58c8c9a4f8c908a8294a1f9b90b9c9e91";
-    nixSha256 = "sha256-rk0rhFLb9LFvKE8AcY7uODkIkHEI/9WFY/qVotoH9U0=";
+    rawImageReference = "crowdsecurity/crowdsec:v1.8.3-debian@sha256:bf1c6104e5991267c897d4d5adaafc11a869033bde7ef36a146c7029aaac7ea7";
+    nixSha256 = "sha256-zyHIe+eTIi1qE2oX8U1mpjZnN72stma0vHq+sy3X1tk=";
     networks = [ "traefik" ];
     environmentFiles = getEnvFiles "crowdsec" "app";
     volumes = [
