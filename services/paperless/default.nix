@@ -20,7 +20,7 @@ in
 
     myVirtualization.containers.paperless.app = {
       rawImageReference = "ghcr.io/paperless-ngx/paperless-ngx:3.6.0@sha256:1b19c2776eac9188d3ce2dde9795ef97260c190ba8ad5abf77a3f8a74e2125d0";
-      nixSha256 = "sha256-Efukr2qb7lGjTENoe9Y6suxz51LFUYmi3dlFDb68KsE=";
+      nixSha256 = "sha256-+8LKgueEWi2GXMaMw5FX9E8v50Tzy1zJL+YPWi2F0cU=";
       environment = {
         "PAPERLESS_URL" = "https://paperless.${domain}";
         "PAPERLESS_ACCOUNT_ALLOW_SIGNUPS" = "false";
