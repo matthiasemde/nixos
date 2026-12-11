@@ -213,8 +213,8 @@ in
     };
 
     myVirtualization.containers.grafana.alloy = lib.mkIf cfg.enableAlloy {
-      rawImageReference = "grafana/alloy:v1.22.0@sha256:f520f92be9ec37af83df426692d578411f039b0663e0456812c8f39015af8f8f";
-      nixSha256 = "sha256-tnE8yilbuFEo/h7M6aZQm2KXaVUygOIfyervkf+Ugnw=";
+      rawImageReference = "grafana/alloy:v1.22.1@sha256:4572ce4de9bbd0d4b5d2165c404f243f25b6ad688b3e41bcb533103b9462459f";
+      nixSha256 = "sha256-tumGWUMJG/lH2ZezB2o9nMZn4zK4eUoj9phlZyVX28w=";
       networks = [
         backendNetwork
         "monitoring"
