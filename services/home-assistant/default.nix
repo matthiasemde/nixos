@@ -143,7 +143,7 @@ in
 
     myVirtualization.containers.piper.server = {
       rawImageReference = "rhasspy/wyoming-piper:2.5.6@sha256:a86442a16da39a9d791953905ca15957a577fcb5fb3b3fcf61bdb2a3ef8e790f";
-      nixSha256 = "sha256-16eUXIpyQ/AIQxJBLu/Hiv+zcA7joISn3pUcDzPrbIw=";
+      nixSha256 = "sha256-klX4BTAaH6tRswW5LiIU1mO7XYhCAMqo2CRKr/RKvns=";
       volumes = [
         "/data/services/piper/data:/data"
       ];
