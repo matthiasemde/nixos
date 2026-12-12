@@ -48,7 +48,7 @@ in
 
   myVirtualization.containers.traefik.error-pages = {
     rawImageReference = "nginx:1.31.11-alpine@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e";
-    nixSha256 = "sha256-dYZNiSbD+mGYZkF/PvUzSQnDqZm3Ejdngi4ILkgSVo0=";
+    nixSha256 = "sha256-oeTfundeXGlHfpRFpskYnFPqtE7SRO0fkaDdULWuizg=";
     networks = [ "traefik" ];
     volumes = [
       "${./config/error.html}:/usr/share/nginx/html/error.html:ro"
