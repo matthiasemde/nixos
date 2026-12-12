@@ -96,7 +96,7 @@ in
 
   myVirtualization.containers.pterodactyl.daemon = {
     rawImageReference = "ccarney16/pterodactyl-daemon:v1.13.6@sha256:cf88a4e854e364291931dcdb2a4f585c246182be0195309e19f9eb3ec99ba7b2";
-    nixSha256 = "sha256-wBSejC/iVJyWc5Qgyxz1uItCobElctBFwbhubAWjdBQ=";
+    nixSha256 = "sha256-vS8DdVoWyLuGI7igL4dllkhy+ka4fRvELIDNWzMeNYM=";
     networks = [
       backendNetwork
       "frp-ingress"
