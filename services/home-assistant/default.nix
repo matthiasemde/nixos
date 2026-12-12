@@ -125,7 +125,7 @@ in
     };
 
     myVirtualization.containers.whisper.server = {
-      rawImageReference = "rhasspy/wyoming-whisper:3.10.0@sha256:9adea5bf1847ee8e887cfbef5de9446bc42b965ad69b34b1cea6f1e60c3417b9";
+      rawImageReference = "rhasspy/wyoming-whisper:3.10.1@sha256:10f42bd4c4501d35cc8eb663ad130525504bb395f8bb27d88cb15baa584349e0";
       nixSha256 = "sha256-O8JsaWaVdstbdkUf13CjPb4odiQHYf1kQ3stmrkRUWg=";
       volumes = [
         "/data/services/whisper/data:/data"
