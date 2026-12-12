@@ -10,7 +10,7 @@ let
 
   panelBaseConfig = {
     rawImageReference = "ccarney16/pterodactyl-panel:v1.15.3@sha256:82dfb90d908682a1611aeb3e8a3a1a5c5d4bea2bc52ca85c39310a7257abe32f";
-    nixSha256 = "sha256-44ikj3B7RccAx0L0E0EoLosHUYlSz5zT181pAKP3J7Q=";
+    nixSha256 = "sha256-1HxrfawAwrXR16tsxX2BdjH26OeBZqIcK/MTysqBAIk=";
     volumes = [
       "/data/services/pterodactyl/panel:/data:z"
     ];
