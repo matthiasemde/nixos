@@ -13,7 +13,7 @@ in
   # Shell history sync server. Requires ATUIN_DB_URI (postgres connection
   # string, including credentials) to be provided via the "server" secret.
   myVirtualization.containers.atuin.server = {
-    rawImageReference = "ghcr.io/atuinsh/atuin:18.27.0@sha256:c33063c3647bc855273c508fd73df8d333d3f22343e4cc4c5c526bad8ce86d74";
+    rawImageReference = "ghcr.io/atuinsh/atuin:18.28.0@sha256:5c4541e9b38a59ee4608fe3907026560768fe4c0d6d06f7a4edfa2bc8fbbb5f1";
     nixSha256 = "sha256-PJJQImeWaylTWLCC4FpeNeIojxov8kpDlssVZiqN0bs=";
     environment = {
       "ATUIN_HOST" = "0.0.0.0";
