@@ -1,8 +1,8 @@
 { ... }:
 {
   myVirtualization.containers.fl-hofmusic.app = {
-    rawImageReference = "nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae";
-    nixSha256 = "sha256-dYZNiSbD+mGYZkF/PvUzSQnDqZm3Ejdngi4ILkgSVo0=";
+    rawImageReference = "nginx:1.31.11-alpine@sha256:05bbdd396baa23e1a0d84ea5d8794b5fc2ff3f1039570159041fd859d7fec96e";
+    nixSha256 = "sha256-oeTfundeXGlHfpRFpskYnFPqtE7SRO0fkaDdULWuizg=";
     networks = [ "traefik" ];
     volumes = [
       "${./config/nginx.conf}:/etc/nginx/nginx.conf:ro"
