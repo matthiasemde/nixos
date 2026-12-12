@@ -95,7 +95,7 @@ in
   };
 
   myVirtualization.containers.pterodactyl.daemon = {
-    rawImageReference = "ccarney16/pterodactyl-daemon:v1.13.4@sha256:8829f403b1bd9420cfe6beb56dab9847d4faee05964c881f9c1917cb97c9289b";
+    rawImageReference = "ccarney16/pterodactyl-daemon:v1.13.6@sha256:cf88a4e854e364291931dcdb2a4f585c246182be0195309e19f9eb3ec99ba7b2";
     nixSha256 = "sha256-wBSejC/iVJyWc5Qgyxz1uItCobElctBFwbhubAWjdBQ=";
     networks = [
       backendNetwork
