@@ -9,7 +9,7 @@ in
 {
   myVirtualization.containers.audiobookshelf.app = {
     rawImageReference = "ghcr.io/advplyr/audiobookshelf:2.39.0@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed";
-    nixSha256 = "sha256-WH+EnCtWhbLiHfcLVUyu9S9SAGI+m1yK/XXl/kKb8gE=";
+    nixSha256 = "sha256-jJRi7220bmO0ckP7mEUh7KZBmSHeWw2CXxAlOSz3YbM=";
     environment = {
       TZ = "Europe/Berlin";
     };
