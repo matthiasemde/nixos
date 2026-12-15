@@ -261,7 +261,7 @@ in
 
   myVirtualization.containers.synapse.admin = {
     rawImageReference = "oci.element.io/element-admin:0.1.22@sha256:0512ce59e00be46d8d6c727353561605442afeefb4a04a2e0b1400e519bd6646";
-    nixSha256 = "sha256-00CM8dlAc8cd+4/XIxmkt9HZ7is/NIhrmkU1+TmADTs=";
+    nixSha256 = "sha256-ty1sO031yPpT2y5ImfinGfFZ5CGWvid5p6gZxPzMyMU=";
     networks = [
       "traefik"
       backendNetwork
