@@ -117,7 +117,7 @@ in
 
     myVirtualization.containers.grafana.app = lib.mkIf cfg.enableGrafana {
       rawImageReference = "grafana/grafana:13.4.0@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2";
-      nixSha256 = "sha256-kOA5ujQ6JROh9e6hSRyNnT0gKzWMVVa4rThxrPFEue4=";
+      nixSha256 = "sha256-6fwrWwG8t+asVbuRD4+CI3hSLOWe+DG9Bjhqhfdkrdw=";
       networks = [
         backendNetwork
         "traefik"
