@@ -12,7 +12,7 @@ in
   myVirtualization.networks.${backendNetwork} = "";
 
   myVirtualization.containers.immich.app = {
-    rawImageReference = "ghcr.io/immich-app/immich-server:v3.4.2@sha256:fc880c1bf665b4aab1e74c15e56ab871225989cd546536e6b77e771869af06bd";
+    rawImageReference = "ghcr.io/immich-app/immich-server:v3.4.3@sha256:28d427a66d98fd2812211fb596639eab213d3450472b458601cf8de8d2e81440";
     nixSha256 = "sha256-DeSdNnCMvYSQIKqpFH6kKEazlHNrmTNli/jR6ulDXqY=";
     volumes = [
       "/etc/localtime:/etc/localtime:ro"
@@ -46,7 +46,7 @@ in
   };
 
   myVirtualization.containers.immich.machine-learning = {
-    rawImageReference = "ghcr.io/immich-app/immich-machine-learning:v3.4.2@sha256:739405742a79bd7447227c553bb62ed5491aa36acf00bc667af7f9c93b6fae91";
+    rawImageReference = "ghcr.io/immich-app/immich-machine-learning:v3.4.3@sha256:a8a8c972335745250e80b45d4bbaa5f011c3d66f17729f4ecb0ce9147d07525d";
     nixSha256 = "sha256-uKTaNAW+GWry/OKZS4hV3zQuJYCdxjnTITQTlmbZJgM=";
     volumes = [ "immich-ml-cache:/cache" ];
     networks = [ backendNetwork ];
