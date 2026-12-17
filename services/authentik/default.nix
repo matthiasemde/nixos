@@ -74,7 +74,7 @@ in
 
     myVirtualization.containers.authentik.server = lib.mkIf cfg.enableStack {
       rawImageReference = "ghcr.io/goauthentik/server:2026.11.1@sha256:14657b22a2a406c7f33bf4884c6bef5ae69ac328fd9e8df183adccd9b28f1c9d";
-      nixSha256 = "sha256-buK7Oj90DEqtbT4HGujG/6klWAhCffK5VlgV/l8S/xE=";
+      nixSha256 = "sha256-b//81j2gFm3Qj2yY2E2RtttfQ4DEoa4oeSqycUJN1sg=";
       cmd = [ "server" ];
       environment = env // {
         "AUTHENTIK_POSTGRESQL__HOST" = "authentik--database";
@@ -108,7 +108,7 @@ in
 
     myVirtualization.containers.authentik.worker = lib.mkIf cfg.enableStack {
       rawImageReference = "ghcr.io/goauthentik/server:2026.11.1@sha256:14657b22a2a406c7f33bf4884c6bef5ae69ac328fd9e8df183adccd9b28f1c9d";
-      nixSha256 = "sha256-buK7Oj90DEqtbT4HGujG/6klWAhCffK5VlgV/l8S/xE=";
+      nixSha256 = "sha256-b//81j2gFm3Qj2yY2E2RtttfQ4DEoa4oeSqycUJN1sg=";
       cmd = [ "worker" ];
       environment = env // {
         "AUTHENTIK_POSTGRESQL__HOST" = "authentik--database";
