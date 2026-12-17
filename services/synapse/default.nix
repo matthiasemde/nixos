@@ -15,7 +15,7 @@ let
   matrixRtcNetwork = "matrix-rtc-backend";
 
   matrixAuthRawImageReference = "ghcr.io/element-hq/matrix-authentication-service:1.31.1@sha256:35d46757d2f2848c648c497ad0ad1a3bbb34e21034d6fd49a8e75046e63c6255";
-  matrixAuthNixSha256 = "sha256-V4ku6X4flsBb4/Pv5o6T0Fs0dE9CxDdxZOJ8otcq+0M=";
+  matrixAuthNixSha256 = "sha256-NOIIVkO2nnNGXQyRoq/0/BtaRSHiznV0rMTGFLE5WRE=";
   matrixAuthImageReference = parseDockerImageReference matrixAuthRawImageReference;
   matrixAuthImage = pkgs.dockerTools.pullImage {
     imageName = matrixAuthImageReference.name;
