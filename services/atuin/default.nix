@@ -14,7 +14,7 @@ in
   # string, including credentials) to be provided via the "server" secret.
   myVirtualization.containers.atuin.server = {
     rawImageReference = "ghcr.io/atuinsh/atuin:18.29.0@sha256:9371358ddfa0c55c58804e2430ec384cb5440be37c6a5a0aca6f4cb1fda5fd1c";
-    nixSha256 = "sha256-71Yu06hw1vtHfKXzRKsZTTTy5wZvAIgtWrJ2djqusO0=";
+    nixSha256 = "sha256-TH3mKU7YxaKyHIYg6PMG8gAdGOw8PRI9kvNL6NUhF1E=";
     environment = {
       "ATUIN_HOST" = "0.0.0.0";
       "ATUIN_PORT" = "8888";
