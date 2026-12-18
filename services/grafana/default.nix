@@ -162,7 +162,7 @@ in
 
     myVirtualization.containers.grafana.prometheus = lib.mkIf cfg.enablePrometheus {
       rawImageReference = "prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c";
-      nixSha256 = "sha256-WyYzvCUezr+AJtVi0Rwt8omeAXZG/R4l5JmjPY9PKtI=";
+      nixSha256 = "sha256-0Nk3omM7UWZ6U3g/PdFTY9v72SgS1PNzGnSndT5xj8U=";
       networks = [
         backendNetwork
         "monitoring"
