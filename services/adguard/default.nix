@@ -10,7 +10,7 @@ let
   networkName = "adguard-macvlan";
   lanIp = config.adguard.lanIp;
 
-  adguardRawImageReference = "adguard/adguardhome:v1.0.0@sha256:f00a586f0d1caa74f149340bfb225014960310488ffa838406b89256900a96c2";
+  adguardRawImageReference = "adguard/adguardhome:v1.0.2@sha256:bf07bd1fcdc47c4b5878897442d77ff8ed103de9cbe65c6b1d868829bf86d152";
   adguardNixSha256 = "sha256-TRUmniIkMMtx5Rn4WyEP+kyUKluHMHuixfaatRd+heM=";
   adguardImageReference = parseDockerImageReference adguardRawImageReference;
   adguardImage = pkgs.dockerTools.pullImage {
