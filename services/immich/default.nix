@@ -17,6 +17,7 @@ in
     volumes = [
       "/etc/localtime:/etc/localtime:ro"
       "/data/services/immich/upload:/usr/src/app/upload"
+      "/data/services/immich/cache:/cache"
       "/data/nas/files/Bilder:/usr/src/app/external/familie"
       "/data/nas/home/Matthias/Pictures:/usr/src/app/external/matthias"
       "/data/nas/home/Theresa/Bilder:/usr/src/app/external/theresa"
