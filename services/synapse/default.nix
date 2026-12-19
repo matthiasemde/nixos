@@ -99,7 +99,7 @@ in
 
   myVirtualization.containers.synapse.matrix-auth-database = {
     rawImageReference = "postgres:19@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6";
-    nixSha256 = "sha256-zH0xxBUum8w4fpGFV6r76jI7ayJuXC8G0qY1Dm26opU=";
+    nixSha256 = "sha256-c9q1i4CvShOWYntCzfgtxZRg6OFM9sdMCg4g3I9ydyQ=";
     environment = {
       "POSTGRES_USER" = "mas_user";
       "POSTGRES_DB" = "mas";
@@ -168,7 +168,7 @@ in
 
   myVirtualization.containers.synapse.database = {
     rawImageReference = "postgres:19@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6";
-    nixSha256 = "sha256-zH0xxBUum8w4fpGFV6r76jI7ayJuXC8G0qY1Dm26opU=";
+    nixSha256 = "sha256-c9q1i4CvShOWYntCzfgtxZRg6OFM9sdMCg4g3I9ydyQ=";
     environment = {
       "POSTGRES_USER" = "synapse";
       "POSTGRES_DB" = "synapse";
