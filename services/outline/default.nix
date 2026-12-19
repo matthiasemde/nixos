@@ -58,7 +58,7 @@ in
   };
 
   myVirtualization.containers.outline.database = {
-    rawImageReference = "postgres:18@sha256:073e7c8b84e2197f94c8083634640ab37105effe1bc853ca4d5fbece3219b0e8";
+    rawImageReference = "postgres:19@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6";
     nixSha256 = "sha256-zH0xxBUum8w4fpGFV6r76jI7ayJuXC8G0qY1Dm26opU=";
     volumes = [ "/data/services/outline/database:/var/lib/postgresql/18/docker" ];
     networks = [ backendNetwork ];
