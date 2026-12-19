@@ -65,8 +65,8 @@ in
   };
 
   myVirtualization.containers.nextcloud.database = {
-    rawImageReference = "postgres:17@sha256:ae3afa4af0906431de8856bf80a8bcf8a9ea6b3609f9e025f927b949ac93467d";
-    nixSha256 = "sha256-2Nqz+MGNn5nzCYCYETWv8JBN2odoq+RuvJ2LGnWT5d8=";
+    rawImageReference = "postgres:19@sha256:d455254c50c665d80688ad9e17f061fcb1ce9c317a213ef8a3816022f10efd81";
+    nixSha256 = "sha256-c9q1i4CvShOWYntCzfgtxZRg6OFM9sdMCg4g3I9ydyQ=";
     volumes = [ "/data/services/nextcloud/database:/var/lib/postgresql/data" ];
     networks = [ backendNetwork ];
     environment = {
