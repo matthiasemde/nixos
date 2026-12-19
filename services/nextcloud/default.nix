@@ -100,7 +100,7 @@ in
 
   myVirtualization.containers.nextcloud.cron = {
     rawImageReference = "alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc";
-    nixSha256 = "sha256-TGJs7156gTiehVmn3FmekptFOFV8Xez4v/YJUf2kNSE=";
+    nixSha256 = "sha256-5JSJ/9ILHHr2sAnW3aUV/3h81Agq3u9WnuxLoZybHa8=";
     volumes = [
       "/etc/localtime:/etc/localtime:ro"
       "/var/run/docker.sock:/var/run/docker.sock:ro"
