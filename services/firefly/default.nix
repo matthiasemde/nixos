@@ -70,7 +70,7 @@ in
 
   myVirtualization.containers.firefly.cron = {
     rawImageReference = "alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e";
-    nixSha256 = "sha256-5JSJ/9ILHHr2sAnW3aUV/3h81Agq3u9WnuxLoZybHa8=";
+    nixSha256 = "sha256-rZejF2EHqZ3sc2sQAZXwSvTurlikgncGUPt8tCJo65I=";
     volumes = [ "/etc/localtime:/etc/localtime:ro" ];
     cmd = [
       "sh"
