@@ -42,7 +42,7 @@ in
 
   myVirtualization.containers.ollama.open-webui = {
     rawImageReference = "openwebui/open-webui:0.14.3@sha256:49abb55aed2a250949a39c37078a997b8ab3df6a4dee1affc3e52f706349d076";
-    nixSha256 = "sha256-039t29TPhoqI6BsKpDO+9eccQDzbkpXAPSIz1ZPnIR8=";
+    nixSha256 = "sha256-RLWCjRhiawnMt1ItGBlg89k3dQ0Fc6Xi1Y1ZQJa7NN0=";
     networks = [
       "traefik"
       backendNetwork
