@@ -46,7 +46,7 @@ let
     };
 
   livekitRawImageReference = "livekit/livekit-server:v1.14.1@sha256:d5156d09b1053fd51a11d4cb568031185813044ea6a93a19363705fa270b1b3c";
-  livekitNixSha256 = "sha256-xYty00xX8FgHNqWb8r2w95IaLLJN3Rfz22BHM9Hhtsw=";
+  livekitNixSha256 = "sha256-iQePxKhNuv/8ZeeE6iiubVAyt38pCEQgoiN3YOqdE/E=";
   livekitImageReference = parseDockerImageReference livekitRawImageReference;
   livekitImage = pkgs.dockerTools.pullImage {
     imageName = livekitImageReference.name;
