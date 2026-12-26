@@ -7,7 +7,7 @@
 {
   myVirtualization.containers.homepage.app = {
     rawImageReference = "ghcr.io/gethomepage/homepage:v2.11.0@sha256:4a82cc6e2cd63d709039a9ea8827274751a1bb04575ef354b8f7295c1d5403b3";
-    nixSha256 = "sha256-oC+2IZ8pnUJ1wGXYJviyIXslKB7HwVv6lPw+a4PluFg=";
+    nixSha256 = "sha256-arko5+N3Yq31tcwCDIJr6D8W2xm6R04tfz1qb5+pRuI=";
     volumes =
       (map (file: "${./config}/${file}:/app/config/${file}:ro") (
         builtins.attrNames (builtins.readDir ./config)
