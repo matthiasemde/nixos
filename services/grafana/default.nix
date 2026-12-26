@@ -214,7 +214,7 @@ in
 
     myVirtualization.containers.grafana.alloy = lib.mkIf cfg.enableAlloy {
       rawImageReference = "grafana/alloy:v1.23.0@sha256:482fa9d30ae826d1ad5379d9ce4977776f3189b3b1f8375586baa0aa540255c4";
-      nixSha256 = "sha256-tumGWUMJG/lH2ZezB2o9nMZn4zK4eUoj9phlZyVX28w=";
+      nixSha256 = "sha256-DVRxvpmRQ2QB9WeLe0cR2KQSZFZgbHqbov5TMdT4T1c=";
       networks = [
         backendNetwork
         "monitoring"
