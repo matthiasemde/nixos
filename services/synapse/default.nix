@@ -205,7 +205,7 @@ in
 
   myVirtualization.containers.synapse.app = {
     rawImageReference = "matrixdotorg/synapse:v1.167.1@sha256:7349ce7195d8154b9aa1ba683cbae695d94b8eae172819bd3b372b94f2eb0550";
-    nixSha256 = "sha256-0PNuppCfMQhumr1/ED1VODe7Wc9LCr5wcjNRpeL1QnU=";
+    nixSha256 = "sha256-Im3er5VMQKLcWzIh+kADOXj1W1AIAFdOUso/bvIadmI=";
     environment = {
       "SYNAPSE_CONFIG_PATH" = "/data/homeserver.yaml";
     };
