@@ -13,7 +13,7 @@ in
 
   myVirtualization.containers.immich.app = {
     rawImageReference = "ghcr.io/immich-app/immich-server:v4.0.1@sha256:f77527b0defb6cb2a031913d654664096258383d80888cae77c15661b9593907";
-    nixSha256 = "sha256-rApdN7HOrqcm6X9m4msD9XfSMnJZzTcqtbrTZ8vo5hw=";
+    nixSha256 = "sha256-QShffS6jCqVqGnD2Q+1j/XEyyV0i12wIRnuce/1wmd0=";
     volumes = [
       "/etc/localtime:/etc/localtime:ro"
       "/data/services/immich/upload:/usr/src/app/upload"
@@ -48,7 +48,7 @@ in
 
   myVirtualization.containers.immich.machine-learning = {
     rawImageReference = "ghcr.io/immich-app/immich-machine-learning:v4.0.1@sha256:0d8d2f2fcb6da353f4b1ed033300f96748b4a22153bea0d7c47f95053637ccc5";
-    nixSha256 = "sha256-murkJl/AvbueRrWjf9VIAAwQotzEa/pBvbXSApswt+Q=";
+    nixSha256 = "sha256-iAf8E3nqxVCBYUW+uiMWd0Q3mInnbYHFPcNdX5Fiho4=";
     volumes = [ "immich-ml-cache:/cache" ];
     networks = [ backendNetwork ];
     labels = {
