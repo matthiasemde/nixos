@@ -7,7 +7,7 @@ in
 
   myVirtualization.containers.traefik.server = {
     rawImageReference = "traefik:v3.8.2@sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968";
-    nixSha256 = "sha256-pHnndF+Sd7f+D7RO6RNhHsvHafDOOOUO/s6gL7RaC/8=";
+    nixSha256 = "sha256-r0qlQkaor0ANCK2ndbtqoRtd+S9VTpATWYL+0EQjU7w=";
     ports = [
       "80:80" # web
       "443:443" # websecure
