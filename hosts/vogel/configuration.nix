@@ -161,6 +161,8 @@
   # Generic command-line automation tool (used for mqtt-remote)
   programs.ydotool.enable = true;
 
+  virtualisation.docker.enable = true;
+
   environment.systemPackages = with pkgs; [
     wget
     vscode
