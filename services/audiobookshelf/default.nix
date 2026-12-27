@@ -8,8 +8,8 @@ let
 in
 {
   myVirtualization.containers.audiobookshelf.app = {
-    rawImageReference = "ghcr.io/advplyr/audiobookshelf:2.39.0@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed";
-    nixSha256 = "sha256-jJRi7220bmO0ckP7mEUh7KZBmSHeWw2CXxAlOSz3YbM=";
+    rawImageReference = "ghcr.io/advplyr/audiobookshelf:3.0.1@sha256:75bb72d40f0bc36791f24c3a1aef95cd4ddab3e1e39ad5eab9ea4fca91a9ef69";
+    nixSha256 = "sha256-yF7UjVcrRuGcUVHJJFym8OniiPl2CFlVxIGzmx3gdwg=";
     environment = {
       TZ = "Europe/Berlin";
     };
