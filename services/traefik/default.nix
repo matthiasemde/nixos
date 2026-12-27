@@ -6,7 +6,7 @@ in
   myVirtualization.networks.traefik = "--ipv6";
 
   myVirtualization.containers.traefik.server = {
-    rawImageReference = "traefik:v3.8.2@sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968";
+    rawImageReference = "traefik:v3.8.3@sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09";
     nixSha256 = "sha256-r0qlQkaor0ANCK2ndbtqoRtd+S9VTpATWYL+0EQjU7w=";
     ports = [
       "80:80" # web
