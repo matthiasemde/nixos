@@ -216,6 +216,9 @@ in
       "${./render-config.py}:/render-config.py:ro"
       "${./entrypoint.sh}:/entrypoint.sh:ro"
       "${./config/log.config}:/data/log.config:ro"
+      "${
+        getSecretFile "synapse" "shared" "lk-jwt-service-registration.yaml"
+      }:/run/secrets/lk-jwt-service-registration.yaml:ro"
     ];
     entrypoint = "/entrypoint.sh";
     networks = [
@@ -329,11 +332,15 @@ in
   myVirtualization.containers.synapse.element-call-jwt = {
     rawImageReference = "ghcr.io/element-hq/lk-jwt-service:0.11.0@sha256:72fe4465669c0cd5ebd2ade5466f6d03737543b370fc9978c80088009765f037";
     nixSha256 = "sha256-tHDsUFYRn5RP230htjwG0s+9rDHGDoyq0BjrPuJniYM=";
+    volumes = [
+      "${
+        getSecretFile "synapse" "shared" "lk-jwt-service-registration.yaml"
+      }:/run/secrets/lk-jwt-service-registration.yaml:ro"
+    ];
     environment = {
       "LIVEKIT_URL" = "https://matrix-rtc-sfu.${domain}";
       "LIVEKIT_HS_SERVER_NAME" = "emdecloud.de";
-      # "LIVEKIT_AS_TOKEN" = "put-token-here"; # set via secret-mgmt
-      # "LIVEKIT_HS_TOKEN" = "put-token-here"; # set via secret-mgmt
+      "LIVEKIT_AS_REGISTRATION_FILE" = "/run/secrets/lk-jwt-service-registration.yaml";
     };
     environmentFiles = getEnvFiles "synapse" "jwt";
     networks = [

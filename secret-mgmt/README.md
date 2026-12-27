@@ -55,6 +55,23 @@ hosts/<hostname>/secrets/<service>/<container>/<file>
 -> /run/mysecrets/<service>/<container>/<file>
 ```
 
+### 3 - Secret permissions
+
+Decrypted secrets default to `root:root` with mode `0400`. If a non-root
+container user needs to read a secret, declare its ownership/permissions under
+`mySecrets.permissions`. Keys are the secret names (the path relative to
+`hosts/<hostname>/secrets/`, or `<service>/<container>` for env files).
+
+```nix
+mySecrets.permissions."synapse/shared/lk-jwt-service-registration.yaml" = {
+  uid = 991;   # numeric UID, also works for container users not on the host
+  gid = 991;   # numeric GID
+  mode = "0400";
+};
+```
+
+Supported options mirror sops-nix: `mode`, `uid`, `gid`, `owner`, and `group`.
+
 ---
 
 ## 📚 Lib Helpers

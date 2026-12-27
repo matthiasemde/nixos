@@ -61,8 +61,10 @@ This repository holds the configuration of my homelab powered by NixOS
 │   │   │   │   └── fileshare
 │   │   │   │       └── password
 │   │   │   ├── synapse
-│   │   │   │   └── matrix-auth-app
-│   │   │   │       └── secrets.yaml
+│   │   │   │   ├── matrix-auth-app
+│   │   │   │   │   └── secrets.yaml
+│   │   │   │   └── shared
+│   │   │   │       └── lk-jwt-service-registration.yaml
 │   │   │   └── traefik
 │   │   │       └── server
 │   │   │           └── crowdsec.toml
@@ -227,7 +229,7 @@ This repository holds the configuration of my homelab powered by NixOS
 └── virtualization
     └── default.nix
 
-77 directories, 146 files
+78 directories, 147 files
 ```
 
 <!-- DIRECTORY_STRUCTURE_END -->

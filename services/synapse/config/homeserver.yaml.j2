@@ -167,7 +167,22 @@ user_directory:
 #     min_lifetime: 1d
 #     max_lifetime: 7d
 
+app_service_config_files:
+  - /run/secrets/lk-jwt-service-registration.yaml
+
+matrix_rtc:
+  transports:
+    - type: m.livekit
+      url: https://matrix-rtc-sfu.emdecloud.de
+  # Lets clients know that Synapse supports the stable form of the LiveKit endpoints which
+  # is included in lk-jwt-service 0.10.0 and above.
+  advertise_msc4195_stable: true
+
+# Delayed events (MSC4140) must be enabled for delegated leave events.
+max_event_delay_duration: 24h
 experimental_features:
+  msc4502_enabled: true   # membership look-ups for lk-jwt-service
+  msc4512_enabled: true   # proxying /rtc/livekit/* to lk-jwt-service
   # MSC3266: Room summary API. Used for knocking over federation
   msc3266_enabled: true
   # MSC4222 needed for syncv2 state_after. This allow clients to

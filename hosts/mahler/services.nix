@@ -106,5 +106,11 @@
       ];
     };
     paperless.oidcClientId = "MbfRgCUPQJ5HUybc2X8mB52cYFvyCVNt2hXgHOCV";
+
+    mySecrets.permissions."synapse/shared/lk-jwt-service-registration.yaml" = {
+      uid = 991;
+      gid = 991;
+      mode = "0400";
+    };
   };
 }

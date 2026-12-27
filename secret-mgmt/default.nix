@@ -116,24 +116,72 @@ let
     path: builtins.replaceStrings [ "${toString secretsDir}/" ] [ "" ] (toString path);
 
   secretFiles = if builtins.pathExists secretsDir then collectSecretFiles secretsDir else [ ];
+
+  generatedSecrets =
+    (if builtins.pathExists envFile then flattenSecrets "" secretsData else { })
+    // builtins.listToAttrs (
+      builtins.map (path: {
+        name = secretNameFromPath path;
+        value = {
+          sopsFile = path;
+          format = detectFormat path;
+          key = "";
+        };
+      }) secretFiles
+    );
+
+  applyPermissions =
+    name: secret:
+    secret
+    // (lib.filterAttrs (_: value: value != null) (config.mySecrets.permissions.${name} or { }));
 in
 {
+  options.mySecrets.permissions = lib.mkOption {
+    type = lib.types.attrsOf (
+      lib.types.submodule {
+        options = {
+          mode = lib.mkOption {
+            type = lib.types.str;
+            default = "0400";
+            description = "Permission mode of the decrypted secret file in octal.";
+          };
+          owner = lib.mkOption {
+            type = lib.types.nullOr lib.types.str;
+            default = null;
+            description = "Owner user of the decrypted secret file. Can only be set if uid is 0.";
+          };
+          group = lib.mkOption {
+            type = lib.types.nullOr lib.types.str;
+            default = null;
+            description = "Group of the decrypted secret file. Can only be set if gid is 0.";
+          };
+          uid = lib.mkOption {
+            type = lib.types.nullOr lib.types.int;
+            default = 0;
+            description = "Numeric UID of the decrypted secret file. Useful for container users that do not exist on the host.";
+          };
+          gid = lib.mkOption {
+            type = lib.types.nullOr lib.types.int;
+            default = 0;
+            description = "Numeric GID of the decrypted secret file. Useful for container groups that do not exist on the host.";
+          };
+        };
+      }
+    );
+    default = { };
+    description = ''
+      Per-secret permission overrides, keyed by the secret name (relative path
+      under `hosts/<hostname>/secrets/`, e.g.
+      `synapse/shared/lk-jwt-service-registration.yaml`, or
+      `<service>/<container>` for env.yaml entries).
+    '';
+  };
+
   config = {
     _module.args = { inherit getEnvFiles getSecretFile; };
 
     sops.defaultSopsFile = if builtins.pathExists envFile then envFile else "";
     sops.age.keyFile = "/nix/persist/var/lib/sops-nix/key.txt";
-    sops.secrets =
-      (if builtins.pathExists envFile then flattenSecrets "" secretsData else { })
-      // builtins.listToAttrs (
-        builtins.map (path: {
-          name = secretNameFromPath path;
-          value = {
-            sopsFile = path;
-            format = detectFormat path;
-            key = "";
-          };
-        }) secretFiles
-      );
+    sops.secrets = lib.mapAttrs applyPermissions generatedSecrets;
   };
 }
