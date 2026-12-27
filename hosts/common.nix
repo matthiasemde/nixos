@@ -52,6 +52,7 @@
       "input" # needed to read events from input devices like zsa consumer control
       "dialout" # used for programming mcus
       "ydotool" # used to access the ydotool socket
+      "lpadmin" # used to administer printers
     ];
     linger = true;
     shell = pkgs.zsh;

@@ -33,6 +33,36 @@
     xkb.layout = "de";
   };
 
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
+
+  services.printing = {
+    enable = true;
+    drivers = with pkgs; [
+      hplip
+      cups-filters
+      cups-browsed
+    ];
+  };
+
+  hardware.printers = {
+    ensurePrinters = [
+      {
+        name = "HP-OfficeJet";
+        location = "Home";
+        deviceUri = "ipp://kackdrucker/ipp/print";
+        model = "everywhere";
+        ppdOptions = {
+          PageSize = "A4";
+        };
+      }
+    ];
+    ensureDefaultPrinter = "HP-OfficeJet";
+  };
+
   nix.settings = {
     substituters = [
       # "https://niri.cachix.org"
