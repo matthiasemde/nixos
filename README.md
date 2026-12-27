@@ -155,8 +155,6 @@ This repository holds the configuration of my homelab powered by NixOS
 │   ├── microbin
 │   │   ├── default.nix
 │   │   └── .env
-│   ├── minio
-│   │   └── default.nix
 │   ├── nas
 │   │   └── default.nix
 │   ├── navidrome
@@ -181,6 +179,8 @@ This repository holds the configuration of my homelab powered by NixOS
 │   │   ├── default.nix
 │   │   ├── README.md
 │   │   └── users
+│   ├── seaweedfs
+│   │   └── default.nix
 │   ├── silverbullet
 │   │   └── default.nix
 │   ├── synapse
@@ -209,6 +209,7 @@ This repository holds the configuration of my homelab powered by NixOS
 │   │   └── default.nix
 │   ├── vaultwarden
 │   │   └── default.nix
+│   ├── volume-control
 │   ├── web-projects
 │   │   ├── config
 │   │   │   ├── index.html
@@ -220,8 +221,6 @@ This repository holds the configuration of my homelab powered by NixOS
 ├── SETUP.md
 ├── .sops.yaml
 ├── tools
-│   ├── ca.crt
-│   ├── ca.key
 │   ├── install-precommit-hook.sh
 │   ├── migrate-db.sh
 │   ├── migrate.sh
@@ -229,7 +228,7 @@ This repository holds the configuration of my homelab powered by NixOS
 └── virtualization
     └── default.nix
 
-78 directories, 147 files
+79 directories, 145 files
 ```
 
 <!-- DIRECTORY_STRUCTURE_END -->

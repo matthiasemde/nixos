@@ -4,7 +4,7 @@
     ../../services/authentik
     ../../services/frp
     ../../services/grafana
-    ../../services/minio
+    ../../services/seaweedfs
     ../../services/traefik
     ../../services/uptime-kuma
   ];
