@@ -12,7 +12,7 @@ in
   myVirtualization.networks.${backendNetwork} = "";
 
   myVirtualization.containers.outline.app = {
-    rawImageReference = "outlinewiki/outline:1.13.0@sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4";
+    rawImageReference = "outlinewiki/outline:1.14.0@sha256:06daad77bc6b9d157a47c4f0740bb603247d5026b9fe61811db31b0f8d404235";
     nixSha256 = "sha256-2Blh+TcUAPDivAappEPli05EUbxiX223WVGlfJWRGW0=";
     networks = [
       backendNetwork
