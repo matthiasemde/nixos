@@ -12,8 +12,8 @@ in
   myVirtualization.networks.${backendNetwork} = "";
 
   myVirtualization.containers.outline.app = {
-    rawImageReference = "outlinewiki/outline:1.14.0@sha256:06daad77bc6b9d157a47c4f0740bb603247d5026b9fe61811db31b0f8d404235";
-    nixSha256 = "sha256-GyEpYhLfxrga6e3LkX3kRplEQFOBcKDVPEQSw26n/m0=";
+    rawImageReference = "outlinewiki/outline:1.14.1@sha256:72281a2664d5128729f28c649595a3f32e3910db272b5c97da3389e759958c87";
+    nixSha256 = "sha256-ciA4A8QvyAC6hCzwAN7QNTzVmnjG40nG37ZWLQinvRg=";
     networks = [
       backendNetwork
       "traefik"
