@@ -33,7 +33,7 @@ in
 
     myVirtualization.containers.home-assistant.app = {
       rawImageReference = "ghcr.io/home-assistant/home-assistant:2026.12.4@sha256:5501371073e240d0577c82c5558e1020849de6b9d33547cdffd06983b68d5bdc";
-      nixSha256 = "sha256-/gIc/KSBoFMwJMJ/Ng9D3CjIBajGQwvQY2daQuoKkzw=";
+      nixSha256 = "sha256-K0EkZ5YuMze+5QwSEemeqzwz3rQpJ9wvltdxVKm+xWg=";
       volumes = [
         "/etc/localtime:/etc/localtime:ro"
         "/data/nas/home/Matthias/Documents/projects/home-assistant-configuration:/config"
