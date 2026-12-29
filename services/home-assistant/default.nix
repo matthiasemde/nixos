@@ -32,7 +32,7 @@ in
     myVirtualization.networks.${maBackendNetwork} = "";
 
     myVirtualization.containers.home-assistant.app = {
-      rawImageReference = "ghcr.io/home-assistant/home-assistant:2026.12.3@sha256:c4db5b6ae253e6484e896265cce937feb9abfa4e89eb5b27e744f5fa04d24aeb";
+      rawImageReference = "ghcr.io/home-assistant/home-assistant:2026.12.4@sha256:5501371073e240d0577c82c5558e1020849de6b9d33547cdffd06983b68d5bdc";
       nixSha256 = "sha256-/gIc/KSBoFMwJMJ/Ng9D3CjIBajGQwvQY2daQuoKkzw=";
       volumes = [
         "/etc/localtime:/etc/localtime:ro"
