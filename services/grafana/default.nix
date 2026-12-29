@@ -116,7 +116,7 @@ in
     myVirtualization.networks.monitoring = "";
 
     myVirtualization.containers.grafana.app = lib.mkIf cfg.enableGrafana {
-      rawImageReference = "grafana/grafana:13.4.0@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2";
+      rawImageReference = "grafana/grafana:13.4.1@sha256:5733544633c2af3000acf7cb689848aaa9a87f8562d15e3f27b3f0f1341263a7";
       nixSha256 = "sha256-6fwrWwG8t+asVbuRD4+CI3hSLOWe+DG9Bjhqhfdkrdw=";
       networks = [
         backendNetwork
