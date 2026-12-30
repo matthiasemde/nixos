@@ -9,8 +9,8 @@ let
 in
 {
   myVirtualization.containers.navidrome.app = {
-    rawImageReference = "deluan/navidrome:0.65.0@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4";
-    nixSha256 = "sha256-V/rMQol2JbGMqPDbnSRlpNDHPttw6yN3jpO8u1ewG1o=";
+    rawImageReference = "deluan/navidrome:0.66.0@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f";
+    nixSha256 = "sha256-qrQcQ8sWuzHhoEQvwO1aR/MEOdhTyLgfrW6ERuPrpk8=";
     environment = {
       ND_SCANSCHEDULE = "1h";
       ND_LOGLEVEL = "warn";
