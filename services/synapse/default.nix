@@ -309,7 +309,7 @@ in
   };
 
   myVirtualization.containers.synapse.ntfy = {
-    rawImageReference = "binwiederhier/ntfy:v2.38@sha256:038da2be5e668fee6d36a62884eea48975e1b71c29a56964e5298c1b9165a573";
+    rawImageReference = "binwiederhier/ntfy:v2.39@sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d";
     nixSha256 = "sha256-a664hAtXwNzHtPjli2BdvwJE/VGMbJGJ9y9iLprmHz0=";
     environment = {
       "NTFY_BASE_URL" = "https://ntfy.${domain}";
