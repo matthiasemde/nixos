@@ -13,6 +13,8 @@
       WEED_MAINTENANCE_BALANCE_ENABLED = "false";
       WEED_MAINTENANCE_ERASURE_CODING_ENABLED = "false";
       WEED_MAINTENANCE_VACUUM_ENABLED = "false";
+      WEED_V = "0"; # verbosity
+      WEED_STDERRTHRESHOULD = "3";
     };
     environmentFiles = getEnvFiles "seaweed" "server";
     volumes = [
