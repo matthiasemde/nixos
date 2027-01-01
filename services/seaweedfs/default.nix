@@ -7,8 +7,8 @@
 }:
 {
   myVirtualization.containers.seaweedfs.server = {
-    rawImageReference = "chrislusf/seaweedfs:4.56@sha256:0d48da8af95e2ce80422102a17c7dada7b4b8afdec7458ed0a792846c3bb460d";
-    nixSha256 = "sha256-LnD8m//VvLQRUDaUzoulAhpiWAuNvsUsOLfpn32dfO0=";
+    rawImageReference = "chrislusf/seaweedfs:4.59@sha256:0ae9cc12ad39b7e8a6dcbe492051e4087cb260dc42c6dbcf006eca3a81a94c44";
+    nixSha256 = "sha256-DirsxNbYlOwEEs48WnfwTaq2drmlBpQWMyU1+DiaUf0=";
     environment = {
       WEED_MAINTENANCE_BALANCE_ENABLED = "false";
       WEED_MAINTENANCE_ERASURE_CODING_ENABLED = "false";
