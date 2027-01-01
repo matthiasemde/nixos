@@ -21,7 +21,7 @@ in
 
   myVirtualization.containers.nextcloud.app = {
     rawImageReference = "nextcloud:35.0.4-apache@sha256:8c1f902eaa3790823facb734357a6697d606ef483a19a9db2b4999635085cfe1";
-    nixSha256 = "sha256-YeRrx6DHy4vosENUz/a2nRQfEMxnHlyER5SuW6PGAJI=";
+    nixSha256 = "sha256-xdU9zIJNBw48NDE6rBIRnjUZ8cSJcPW7PDFgJebORR8=";
     volumes = [
       "/data/services/nextcloud/app/config:/var/www/html/config"
       "/data/services/nextcloud/app/data:/var/www/html/data"
