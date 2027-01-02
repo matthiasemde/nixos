@@ -1,0 +1,22 @@
+# SearXNG instance settings for search.emdecloud.de.
+#
+# The packaged SearXNG defaults are used as the base (use_default_settings);
+# only instance-specific overrides live here. Environment variables take
+# precedence where noted:
+#   SEARXNG_BASE_URL -> server.base_url   (set in default.nix)
+#   SEARXNG_SECRET   -> server.secret_key (set via sops env file)
+
+use_default_settings: true
+
+general:
+  instance_name: "SearXNG"
+
+server:
+  # Rate limiting requires the Valkey backend configured below.
+  limiter: true
+  # Proxy image results through SearXNG to hide client IPs from origin servers.
+  image_proxy: true
+
+valkey:
+  # Cache and limiter backend (searxng--redis container on searxng-backend).
+  url: "valkey://searxng--redis:6379/0"

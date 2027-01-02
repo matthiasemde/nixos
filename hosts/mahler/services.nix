@@ -19,11 +19,13 @@
     ../../services/navidrome
     ../../services/nas
     ../../services/nextcloud
+    ../../services/odysseus
     ../../services/ollama
     ../../services/outline
     ../../services/paperless
     # ../../services/pterodactyl
     ../../services/radicale
+    ../../services/searxng
     # ../../services/silverbullet
     ../../services/synapse
     ../../services/traefik

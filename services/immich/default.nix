@@ -57,7 +57,7 @@ in
   };
 
   myVirtualization.containers.immich.redis = {
-    rawImageReference = "docker.io/valkey/valkey:8-bookworm@sha256:fec42f399876eb6faf9e008570597741c87ff7662a54185593e74b09ce83d177";
+    rawImageReference = "valkey/valkey:9.2.2@sha256:22f273e7b88e7ff2abfac232b271e59fba00108419728a68208be93ca47cb268";
     nixSha256 = "sha256-pRgJXPCztxizPzsRTPvBbNAxLC4XXBtIMKtz3joyLPk=";
     networks = [ backendNetwork ];
     cmd = [
